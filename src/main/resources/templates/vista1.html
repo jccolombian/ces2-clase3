@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"
+xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>vista1</title>
+    <style>
+        table {
+          border-collapse: collapse;
+        }
+        th, td {
+          border: 1px solid black;
+          padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <tr>
+        <th>Nombre</th>
+        <th>Genero</th>
+    </tr>
+    <tr th:each="persona : ${datos}">
+        <td th:text="${persona.nombre}"></td>
+        <td th:text="${persona.genero}"></td>
+    </tr>
+</table>
+</body>
+</html>

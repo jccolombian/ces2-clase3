@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>vista2</title>
+</head>
+<body>
+<div style="background-color: blue; color: white; padding: 10px;">
+    incrementByOne(1), <span th:text="${datos}"></span>
+</div>
+
+<div style="background-color: #FF83FA; color: white; padding: 10px;">
+    incrementByOneFunction.apply(1), <span th:text="${datos2}"></span>
+</div>
+
+<div style="background-color: #9400D3; color: white; padding: 10px;">
+    multiplyByTen.apply(incremento2), <span th:text="${datos3}"></span>
+</div>
+
+<div style="background-color: #836FFF; color: white; padding: 10px;">
+    addBy1AndThenMultiplyBy10.apply(1), <span th:text="${datos4}"></span>
+</div>
+
+<div style="background-color: #3CB371; color: white; padding: 10px;">
+    addBy1AndThenMultiplyBy10.apply(4), <span th:text="${datos5}"></span>
+</div>
+</body>
+</html>
